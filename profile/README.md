@@ -36,7 +36,7 @@ Workfile builds and hosts websites for small businesses. An owner describes the 
 
 ## For developers
 
-Connect Claude Code, Codex, Claude or ChatGPT to Workfile with [workfile-plugin](https://github.com/Workfile-IO/workfile-plugin).
+Connect Claude Code, Codex, Claude or ChatGPT to Workfile with [workfile-plugin](https://github.com/workfile-io/workfile-plugin).
 
 Every site Workfile hosts carries `<meta name="generator" content="Workfile">`.
 
