@@ -26,7 +26,7 @@ Workfile builds and hosts websites for small businesses. An owner describes the 
     <td width="33%"><a href="https://smile-studio.workfile.dev/"><img src="img/s012stdn2.jpg" alt="Smile Studio, a dental clinic"></a><br><sub><b>Smile Studio</b> · dental clinic</sub></td>
   </tr>
   <tr>
-    <td><a href="https://roohdaar-attars.workfile.dev/"><img src="img/sq24ygmeq.jpg" alt="Roohdaar Attars, a attar and perfume shop"></a><br><sub><b>Roohdaar Attars</b> · perfume shop</sub></td>
+    <td><a href="https://roohdaar-attars.workfile.dev/"><img src="img/sq24ygmeq.jpg" alt="Roohdaar Attars, an attar and perfume shop"></a><br><sub><b>Roohdaar Attars</b> · attar and perfume shop</sub></td>
     <td><a href="https://dheemi-candles.workfile.dev/"><img src="img/s5odweq8a.jpg" alt="Dheemi Candles, a candle shop"></a><br><sub><b>Dheemi Candles</b> · candle shop</sub></td>
     <td><a href="https://mithaas.workfile.dev/"><img src="img/sinplvqa.jpg" alt="Mithaas, a sweet shop"></a><br><sub><b>Mithaas</b> · sweet shop</sub></td>
   </tr>
